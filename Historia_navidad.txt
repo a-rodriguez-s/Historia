@@ -2,6 +2,13 @@ print("Así empieza la historia navideña")
 print("Es medianoche y escuchas ruido en el salon")
 decisión = input ("¿Que haces? (mirar/nada)")
 if decisión == "mirar":
+  print("Bajas a mirar pero no encuentras nada")
+else:
+  print("Prefieres quedarte con las dudas")
+print("Decides ver una película con palomitas")
+print("Pero mientras ves la película escuchas el mismo ruido pero en la cocina")
+decisión = input ("¿Que haces? (mirar/nada)")
+if decisión == "mirar":
   print("Incompleto")
 else:
   print("Incompleto")
