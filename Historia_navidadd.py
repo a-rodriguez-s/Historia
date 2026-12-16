@@ -4,4 +4,4 @@ decisión = input("¿Que haces? (mirar/nada)")
 if decisión == "mirar":
     print("Incompleto")
 else:
-    print("Incompleto")
+    print("Incompleto-")
